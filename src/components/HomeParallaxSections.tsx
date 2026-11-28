@@ -50,13 +50,12 @@ export default function HomeParallaxSections() {
           style={{ transform: `translate3d(0, ${headingGallery.y}px, 0)` }}
         >
           <h2 className="mb-3 text-3xl font-bold text-white sm:text-4xl">
-            Paintless dent repair Houston — factory-look results
+            Real paintless dent repair in Houston
           </h2>
           <p className="mx-auto max-w-2xl text-gray-400">
-            Hail Lions specializes in paintless dent repair Houston drivers trust:
-            paintless dent removal Houston locals use for door dings, and
-            professional dent repair Houston without unnecessary paint or filler.
-            Send photos for a fast estimate.
+            We remove door dings, creases, and hail marks without sanding or
+            repainting—so your original finish stays intact. Upload a few photos
+            and we&apos;ll send a clear estimate before we ever show up.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
