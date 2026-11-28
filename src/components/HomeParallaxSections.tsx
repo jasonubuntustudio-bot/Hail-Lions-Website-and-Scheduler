@@ -80,10 +80,6 @@ export default function HomeParallaxSections() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-center text-xs text-gray-500">
-          Placeholder stock photos — swap in your before/after shots for max
-          impact.
-        </p>
       </section>
 
       <section className="bg-gradient-to-b from-transparent via-cyan-950/20 to-transparent py-14 sm:py-20">

@@ -26,7 +26,7 @@ export const IMAGES = {
     {
       src: "/images/gallery-4.webp",
       alt: "Paintless dent removal on body panel",
-      label: "Factory finish",
+      label: "Factory-looking finish",
     },
   ],
   services: [
