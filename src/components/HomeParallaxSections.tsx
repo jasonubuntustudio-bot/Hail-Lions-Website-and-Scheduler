@@ -53,7 +53,7 @@ export default function HomeParallaxSections() {
             Real paintless dent repair in Houston
           </h2>
           <p className="mx-auto max-w-2xl text-gray-400">
-            We remove door dings, creases, and hail marks without sanding or
+            We remove door dings, creases, and hail damage without sanding or
             repainting—so your original finish stays intact. Upload a few photos
             and we&apos;ll send a clear estimate before we ever show up.
           </p>
@@ -170,7 +170,7 @@ export default function HomeParallaxSections() {
             is our core service: we restore metal without sanding or repainting
             when the factory paint is intact. That same approach powers{" "}
             <strong className="text-white">paintless dent removal Houston</strong>{" "}
-            customers request after door dings and shopping-cart marks.
+            customers request after door dings and shopping-cart damage.
           </p>
           <p>
             Need broader <strong className="text-white">dent repair Houston</strong>{" "}

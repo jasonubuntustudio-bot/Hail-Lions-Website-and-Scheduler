@@ -40,7 +40,7 @@ export default function PaintlessDentRepairPage() {
           drivers trust uses specialized rods, tips, and glue-pull systems to
           work metal back toward its original contour. When the paint surface is
           unbroken, <strong className="text-white">paintless dent removal Houston</strong>{" "}
-          can fix door dings, many creases, and hail marks without sanding or
+          can fix door dings, many creases, and hail damage without sanding or
           repainting.
         </p>
         <p>

@@ -40,7 +40,7 @@ export const AREAS: AreaContent[] = [
     tagline: "Citywide mobile PDR — from the Heights to the Energy Corridor",
     intro: [
       "Hail Lions is a mobile paintless dent repair Houston team built for a metro this large: we meet you at home, the office, or a job site instead of asking you to leave a vehicle at a body shop for days.",
-      "Paintless dent removal Houston drivers request most often is for door dings in dense parking decks and soft hail marks after spring cells. When the factory paint is unbroken, we work the metal back without filler or a blend-and-paint cycle.",
+      "Paintless dent removal Houston drivers request most often is for door dings in dense parking decks and soft hail damage after spring cells. When the factory paint is unbroken, we work the metal back without filler or a blend-and-paint cycle.",
       "Auto dent repair across the city covers cars, trucks, and SUVs. You send photos first so the estimate is grounded in what we can actually see—not a generic phone quote.",
     ],
     hailHeading: "Auto hail damage repair across Houston",
@@ -99,7 +99,7 @@ export const AREAS: AreaContent[] = [
     ],
     hailHeading: "West-side storms and auto hail damage repair",
     hailBody: [
-      "Storm tracks often push across Fort Bend and western Harris County. Katy subdivisions see clustered hail that looks worse than it is—many marks are excellent PDR candidates.",
+      "Storm tracks often push across Fort Bend and western Harris County. Katy subdivisions see clustered hail that looks worse than it is—much of that damage is an excellent PDR candidates.",
       "Auto hail damage repair here is mobile-first: estimate online, then we work in your driveway when weather and access cooperate. Insurance approved documentation is available for your adjuster.",
     ],
     servicesHeading: "Katy & Cinco Ranch services",
@@ -155,7 +155,7 @@ export const AREAS: AreaContent[] = [
     ],
     servicesHeading: "Cypress service list",
     services: [
-      "Paintless dent repair Cypress for door dings and cart marks",
+      "Paintless dent repair Cypress for door dings and cart damage",
       "Paintless dent removal on aluminum and steel panels where access allows",
       "Dent repair Cypress for creases that still hold clear coat",
       "Auto dent repair for personal and light commercial vehicles",
@@ -340,7 +340,7 @@ export const AREAS: AreaContent[] = [
     ],
     hailHeading: "Fort Bend storms and auto hail damage repair",
     hailBody: [
-      "Southwest cells can still drop enough ice to stipple hoods across Sugar Land. Many of those marks remain excellent PDR candidates.",
+      "Southwest cells can still drop enough ice to stipple hoods across Sugar Land. Much of that damage remains excellent PDR candidates.",
       "Auto hail damage repair is planned panel by panel from your photos, with insurance approved style paperwork when a claim is involved.",
     ],
     servicesHeading: "Sugar Land services",
@@ -561,7 +561,7 @@ export const AREAS: AreaContent[] = [
     ],
     hailHeading: "South-side auto hail damage repair",
     hailBody: [
-      "Storms sliding across Brazoria and southern Harris can still ice Pearland roofs and hoods. Many of those marks remain strong PDR candidates.",
+      "Storms sliding across Brazoria and southern Harris can still ice Pearland roofs and hoods. Much of that damage remains strong PDR candidates.",
       "Auto hail damage repair is planned from your photos, with insurance approved style estimates when a claim is part of the plan.",
     ],
     servicesHeading: "Pearland services",
