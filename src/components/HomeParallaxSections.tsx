@@ -93,9 +93,9 @@ export default function HomeParallaxSections() {
               Auto dent repair & auto hail damage repair
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-gray-400">
-              From parking-lot dings to hail storm damage, Hail Lions provides
-              mobile service across greater Houston. Insurance company approved
-              and preferred.
+              From parking-lot dings to hailstorm damage, Hail Lions provides
+              mobile service across greater Houston. Insurance-approved and
+              preferred by many carriers.
             </p>
           </div>
           <div className="grid gap-5 md:grid-cols-3">
