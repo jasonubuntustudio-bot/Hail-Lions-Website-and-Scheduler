@@ -25,6 +25,11 @@ export default function Footer() {
             <h4 className="font-semibold text-white mb-3">Services</h4>
             <ul className="space-y-1 text-sm text-gray-400">
               <li>
+                <Link href="/services" className="hover:text-cyan-400 block py-2">
+                  All services
+                </Link>
+              </li>
+              <li>
                 <Link href="/services/paintless-dent-repair" className="hover:text-cyan-400 block py-2">
                   Paintless Dent Repair
                 </Link>
@@ -40,8 +45,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/classic-car-pdr" className="hover:text-cyan-400">
+                <Link href="/services/classic-car-pdr" className="hover:text-cyan-400 block py-2">
                   Classic Car PDR
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas" className="hover:text-cyan-400 block py-2">
+                  Service areas
                 </Link>
               </li>
             </ul>
