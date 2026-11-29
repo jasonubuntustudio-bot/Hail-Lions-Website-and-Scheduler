@@ -60,7 +60,7 @@ export default function AboutPage() {
           <div className="mb-4 flex justify-center sm:justify-start">
             <div className="relative h-36 w-36 overflow-hidden rounded-2xl border border-cyan-500/30 shadow-lg shadow-cyan-500/10 sm:h-40 sm:w-40">
               <Image
-                src="/images/about-jason.webp"
+                src="/images/about-jason.avif"
                 alt={`${OWNER_1_NAME} — Co-Owner, Hail Lions`}
                 fill
                 className="object-cover object-top"
