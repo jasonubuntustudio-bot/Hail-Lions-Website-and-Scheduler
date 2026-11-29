@@ -162,19 +162,18 @@ export default function HomeParallaxSections() {
         </div>
         <div className="mx-auto mt-12 max-w-3xl space-y-4 text-center text-gray-400 leading-relaxed">
           <p>
-            <strong className="text-white">Paintless dent repair Houston</strong>{" "}
+            <strong className="text-white">Mobile paintless dent repair in Houston</strong>{" "}
             is our core service: we restore metal without sanding or repainting
-            when the factory paint is intact. That same approach powers{" "}
-            <strong className="text-white">paintless dent removal Houston</strong>{" "}
-            customers request after door dings and shopping-cart damage.
+            when the factory paint is intact. That same PDR mindset applies
+            whether your vehicle has door dings or shopping-cart damage.
           </p>
           <p>
-            Need broader <strong className="text-white">dent repair Houston</strong>{" "}
-            help or full-panel{" "}
+            Need specialized{" "}
+            <strong className="text-white">dent repair service</strong> or
+            full-panel{" "}
             <strong className="text-white">auto hail damage repair</strong>? We
             assess from your photos, explain what PDR can and cannot do, and
-            support an <strong className="text-white">insurance approved</strong>{" "}
-            workflow when your carrier covers the loss.
+            give an honest estimate.
           </p>
           <p className="text-sm text-gray-500">
             Serving Houston, Baytown, Katy, Cypress, The Woodlands, Spring, and
