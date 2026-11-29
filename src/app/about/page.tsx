@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, User, Camera } from "lucide-react";
 import {
   PHONE,
@@ -56,8 +57,17 @@ export default function AboutPage() {
       <h2 className="mb-6 mt-12 text-2xl font-bold text-white">Ownership</h2>
       <div className="mb-10 grid gap-4 sm:grid-cols-2">
         <div className="rounded-2xl border border-gray-800 bg-gray-900 p-6">
-          <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cyan-500/15">
-            <User className="text-cyan-400" size={24} />
+          <div className="mb-4 flex justify-center sm:justify-start">
+            <div className="relative h-36 w-36 overflow-hidden rounded-2xl border border-cyan-500/30 shadow-lg shadow-cyan-500/10 sm:h-40 sm:w-40">
+              <Image
+                src="/images/about-jason.webp"
+                alt={`${OWNER_1_NAME} — Co-Owner, Hail Lions`}
+                fill
+                className="object-cover object-top"
+                sizes="160px"
+                priority
+              />
+            </div>
           </div>
           <h3 className="text-lg font-semibold text-white">{OWNER_1_NAME}</h3>
           <p className="mb-3 text-sm text-cyan-400">{OWNER_1_TITLE}</p>
