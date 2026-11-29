@@ -41,7 +41,7 @@ export default function AboutPage() {
           The name stands for{" "}
           <strong className="text-white">Honesty, Integrity, and Pride</strong>{" "}
           in the work. Paintless dent repair is a craft here — not a volume line.
-          If you are not satisfied, you do not owe for that repair. Every job
+          If you are not satisfied, you do not pay for that repair. Every job
           carries a lifetime warranty for as long as you own the vehicle.
         </p>
         <p>
@@ -105,8 +105,8 @@ export default function AboutPage() {
         </p>
         <p>
           For Jason, PDR is a passion. Ask a technical question and you will get
-          a thorough answer. Love of the craft is what turns a job into work
-          worth standing behind.
+          a thorough answer. That care is what turns a job into work worth
+          standing behind.
         </p>
       </div>
 

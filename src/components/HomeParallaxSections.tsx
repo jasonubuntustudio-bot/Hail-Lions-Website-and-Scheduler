@@ -137,14 +137,14 @@ export default function HomeParallaxSections() {
           style={{ transform: `translate3d(0, ${headingWhy.y}px, 0)` }}
         >
           <h2 className="text-3xl font-bold text-white">
-            Why Hail Lions for dent repair Houston?
+            Why Hail Lions for dent repair in Houston?
           </h2>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           <FeatureCard
             icon={Truck}
             title="Fully Mobile"
-            body="Paintless dent removal Houston-wide at your home, work, or dealership. No shop drop-off for most jobs."
+            body="Paintless dent removal across Houston — at your home, work, or dealership. No shop drop-off for most jobs."
             factor={0.2}
           />
           <FeatureCard
