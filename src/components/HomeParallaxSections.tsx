@@ -7,7 +7,7 @@ import { useParallax } from "@/hooks/useParallax";
 import { IMAGES } from "@/lib/images";
 
 const GALLERY_FACTORS = [0.28, 0.4, 0.22, 0.36];
-const SERVICE_FACTORS = [0.32, 0.42, 0.28];
+const SERVICE_FACTORS = [0.32, 0.42, 0.28, 0.35];
 
 function FeatureCard({
   icon: Icon,
@@ -98,7 +98,7 @@ export default function HomeParallaxSections() {
               preferred by many carriers.
             </p>
           </div>
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {IMAGES.services.map((s, i) => (
               <Link
                 key={s.href}
@@ -162,22 +162,60 @@ export default function HomeParallaxSections() {
         </div>
         <div className="mx-auto mt-12 max-w-3xl space-y-4 text-center text-gray-400 leading-relaxed">
           <p>
-            <strong className="text-white">Mobile paintless dent repair in Houston</strong>{" "}
+            <Link
+              href="/services/paintless-dent-repair"
+              className="font-semibold text-white hover:text-cyan-400"
+            >
+              Mobile paintless dent repair in Houston
+            </Link>{" "}
             is our core service: we restore metal without sanding or repainting
             when the factory paint is intact. That same PDR mindset applies
             whether your vehicle has door dings or shopping-cart damage.
           </p>
           <p>
-            Need specialized{" "}
-            <strong className="text-white">dent repair service</strong> or
-            full-panel{" "}
-            <strong className="text-white">auto hail damage repair</strong>? We
-            assess from your photos, explain what PDR can and cannot do, and
+            Need specialized dent repair service or full-panel{" "}
+            <Link
+              href="/services/hail-damage-repair"
+              className="font-semibold text-white hover:text-cyan-400"
+            >
+              auto hail damage repair
+            </Link>
+            ? We assess from your photos, explain what PDR can and cannot do, and
             give an honest estimate.
           </p>
           <p className="text-sm text-gray-500">
-            Serving Houston, Baytown, Katy, Cypress, The Woodlands, Spring, and
-            surrounding cities with mobile auto dent repair.
+            Serving{" "}
+            <Link href="/areas/houston" className="text-cyan-400 hover:underline">
+              Houston
+            </Link>
+            ,{" "}
+            <Link href="/areas/baytown" className="text-cyan-400 hover:underline">
+              Baytown
+            </Link>
+            ,{" "}
+            <Link href="/areas/katy" className="text-cyan-400 hover:underline">
+              Katy
+            </Link>
+            ,{" "}
+            <Link href="/areas/cypress" className="text-cyan-400 hover:underline">
+              Cypress
+            </Link>
+            ,{" "}
+            <Link
+              href="/areas/the-woodlands"
+              className="text-cyan-400 hover:underline"
+            >
+              The Woodlands
+            </Link>
+            ,{" "}
+            <Link href="/areas/spring" className="text-cyan-400 hover:underline">
+              Spring
+            </Link>
+            , and{" "}
+            <Link href="/areas" className="text-cyan-400 hover:underline">
+              surrounding cities
+            </Link>{" "}
+            with mobile auto dent repair.
           </p>
         </div>
       </section>

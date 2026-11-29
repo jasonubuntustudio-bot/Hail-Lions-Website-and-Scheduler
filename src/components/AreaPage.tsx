@@ -104,6 +104,31 @@ export default function AreaPage({ area }: { area: AreaContent }) {
           </a>
           .
         </p>
+
+        <p className="text-sm text-gray-500">
+          Related services:{" "}
+          <Link
+            href="/services/paintless-dent-repair"
+            className="text-cyan-400 hover:underline"
+          >
+            paintless dent repair
+          </Link>
+          ,{" "}
+          <Link
+            href="/services/hail-damage-repair"
+            className="text-cyan-400 hover:underline"
+          >
+            hail damage repair
+          </Link>
+          , and{" "}
+          <Link
+            href="/services/mobile-dent-repair"
+            className="text-cyan-400 hover:underline"
+          >
+            mobile dent repair
+          </Link>
+          .
+        </p>
       </div>
 
       <div className="mt-10 flex flex-col gap-4 sm:flex-row">

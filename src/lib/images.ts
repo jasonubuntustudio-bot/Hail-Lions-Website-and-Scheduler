@@ -48,6 +48,12 @@ export const IMAGES = {
       desc: "We come to your driveway, office, or dealership in Houston.",
       img: "/images/service-mobile.webp",
     },
+    {
+      href: "/services/classic-car-pdr",
+      title: "Classic Car PDR",
+      desc: "Careful paintless repair that protects original paint and collector value.",
+      img: "/images/service-classic.webp",
+    },
   ],
   /** Detail page heroes */
   serviceHero: {

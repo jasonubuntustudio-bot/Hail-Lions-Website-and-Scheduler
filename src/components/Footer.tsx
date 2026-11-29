@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-gray-800 bg-black py-10 sm:py-12 safe-bottom">
       <div className="max-w-6xl mx-auto px-4">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-10">
           <div>
             <div className="flex items-center gap-3 mb-4">
               <Image src="/logo.png" alt="Hail Lions" width={40} height={40} />
@@ -49,9 +49,45 @@ export default function Footer() {
                   Classic Car PDR
                 </Link>
               </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-white mb-3">Areas</h4>
+            <ul className="space-y-1 text-sm text-gray-400">
               <li>
-                <Link href="/areas" className="hover:text-cyan-400 block py-2">
-                  Service areas
+                <Link href="/areas" className="hover:text-cyan-400 block py-1.5">
+                  All areas
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/houston" className="hover:text-cyan-400 block py-1.5">
+                  Houston
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/katy" className="hover:text-cyan-400 block py-1.5">
+                  Katy
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/cypress" className="hover:text-cyan-400 block py-1.5">
+                  Cypress
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/the-woodlands" className="hover:text-cyan-400 block py-1.5">
+                  The Woodlands
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/baytown" className="hover:text-cyan-400 block py-1.5">
+                  Baytown
+                </Link>
+              </li>
+              <li>
+                <Link href="/areas/spring" className="hover:text-cyan-400 block py-1.5">
+                  Spring
                 </Link>
               </li>
             </ul>

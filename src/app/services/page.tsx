@@ -104,6 +104,36 @@ export default function ServicesPage() {
             </li>
           ))}
         </ul>
+        <p className="mb-6 text-center text-sm text-gray-500">
+          We serve{" "}
+          <Link href="/areas/houston" className="text-cyan-400 hover:underline">
+            Houston
+          </Link>
+          ,{" "}
+          <Link href="/areas/katy" className="text-cyan-400 hover:underline">
+            Katy
+          </Link>
+          ,{" "}
+          <Link href="/areas/cypress" className="text-cyan-400 hover:underline">
+            Cypress
+          </Link>
+          ,{" "}
+          <Link
+            href="/areas/the-woodlands"
+            className="text-cyan-400 hover:underline"
+          >
+            The Woodlands
+          </Link>
+          ,{" "}
+          <Link href="/areas/baytown" className="text-cyan-400 hover:underline">
+            Baytown
+          </Link>
+          , and{" "}
+          <Link href="/areas" className="text-cyan-400 hover:underline">
+            more
+          </Link>
+          .
+        </p>
         <div className="text-center">
           <Link
             href="/book"
