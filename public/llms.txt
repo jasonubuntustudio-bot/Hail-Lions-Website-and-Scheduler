@@ -1,0 +1,57 @@
+# Hail Lions
+
+> Mobile paintless dent repair (PDR) across greater Houston, Texas. Hail Lions LLC — The Kings of Dent Repair. Photo-first estimates, on-site service, 100% satisfaction guarantee, lifetime warranty.
+
+Base URL: https://haillions.com/
+
+Hail Lions is a fully mobile paintless dent repair company serving Houston, Baytown, Katy, Cypress, The Woodlands, Spring, and nearby cities. Customers send vehicle photos for an estimate, accept online, then schedule a mobile appointment. Co-owners: Jason Huddleston (281) 994-8889 and Derrick Fraser (346) 216-6384.
+
+## Primary pages
+
+- [Home](https://haillions.com/): Overview of mobile PDR and hail damage repair in Houston
+- [Book / Start with Photos](https://haillions.com/book): Submit vehicle photos and contact info for a quote
+- [Check my quote](https://haillions.com/quote): Look up an existing quote by reference code
+- [Services](https://haillions.com/services): All repair services
+- [Paintless Dent Repair](https://haillions.com/services/paintless-dent-repair): Factory-finish PDR without sanding or repainting
+- [Hail Damage Repair](https://haillions.com/services/hail-damage-repair): Mobile auto hail damage repair
+- [Mobile Dent Repair Service](https://haillions.com/services/mobile-dent-repair): On-site service at home, work, or dealership
+- [Classic Car PDR](https://haillions.com/services/classic-car-pdr): Paintless repair for collector and classic vehicles
+- [Service areas](https://haillions.com/areas): Houston-area cities we serve
+- [Guarantee](https://haillions.com/guarantee): 100% satisfaction guarantee and lifetime warranty
+- [About](https://haillions.com/about): Ownership, honesty, integrity, pride
+- [Contact](https://haillions.com/contact): Phone numbers and booking options
+
+## Service areas
+
+- [Houston](https://haillions.com/areas/houston): Paintless dent repair Houston
+- [Baytown](https://haillions.com/areas/baytown): Mobile PDR Baytown
+- [Katy](https://haillions.com/areas/katy): Paintless dent repair Katy
+- [Cypress](https://haillions.com/areas/cypress): Mobile dent repair Cypress
+- [The Woodlands](https://haillions.com/areas/the-woodlands): PDR The Woodlands
+- [Spring](https://haillions.com/areas/spring): Dent repair Spring TX
+- [Sugar Land](https://haillions.com/areas/sugar-land)
+- [Tomball](https://haillions.com/areas/tomball)
+- [Conroe](https://haillions.com/areas/conroe)
+- [Pasadena](https://haillions.com/areas/pasadena)
+- [Pearland](https://haillions.com/areas/pearland)
+- [Kingwood](https://haillions.com/areas/kingwood)
+
+## How booking works
+
+1. Customer uploads vehicle damage photos at /book
+2. Hail Lions reviews photos and prepares a quote range
+3. Customer receives an approval / schedule link
+4. After acceptance, customer picks day, time, and location
+5. Technicians perform paintless dent repair on-site when the panel is a PDR candidate
+
+## Contact
+
+- Main / Jason Huddleston: (281) 994-8889
+- Derrick Fraser (Co-Owner): (346) 216-6384
+- Website: https://haillions.com
+- Business: Hail Lions LLC — Houston, TX
+
+## Optional
+
+- [Sitemap](https://haillions.com/sitemap.xml)
+- [Robots](https://haillions.com/robots.txt)

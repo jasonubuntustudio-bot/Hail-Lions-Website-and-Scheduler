@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 const site =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://hail-lions-website-and-scheduler.vercel.app";
+  "https://haillions.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {
