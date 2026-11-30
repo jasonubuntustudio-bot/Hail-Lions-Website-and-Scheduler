@@ -27,7 +27,7 @@ const SERVICES = [
   },
   {
     href: "/services/mobile-dent-repair",
-    title: "Mobile Dent Repair",
+    title: "Mobile Dent Repair Service",
     keyword: "Mobile PDR",
     desc: "We come to your home, office, or workplace across greater Houston. No shop drop-off for most qualifying jobs.",
     img: IMAGES.serviceHero.mobile,

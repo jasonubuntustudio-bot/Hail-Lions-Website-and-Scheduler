@@ -41,7 +41,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/services/mobile-dent-repair" className="hover:text-cyan-400 block py-2">
-                  Mobile Dent Repair
+                  Mobile Dent Repair Service
                 </Link>
               </li>
               <li>

@@ -46,7 +46,7 @@ export const IMAGES = {
     },
     {
       href: "/services/mobile-dent-repair",
-      title: "Mobile Dent Repair",
+      title: "Mobile Dent Repair Service",
       desc: "We come to your driveway, office, or dealership in Houston.",
       img: "/images/service-mobile.avif",
       imgAlt: "Mobile paintless dent repair setup at a customer location",
