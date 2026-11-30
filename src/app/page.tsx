@@ -41,7 +41,7 @@ export default function HomePage() {
           {[
             { icon: Shield, label: "100% Guarantee" },
             { icon: Check, label: "Lifetime Warranty" },
-            { icon: Truck, label: "Fully Mobile Service" },
+            { icon: Truck, label: "We come to you" },
             { icon: MapPin, label: "Houston & Baytown" },
           ].map(({ icon: Icon, label }) => (
             <div key={label} className="flex flex-col items-center gap-1.5">

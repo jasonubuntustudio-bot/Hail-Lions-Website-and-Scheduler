@@ -143,7 +143,7 @@ export default function HomeParallaxSections() {
         <div className="grid gap-5 md:grid-cols-3">
           <FeatureCard
             icon={Truck}
-            title="Fully Mobile Service"
+            title="We come to you"
             body="Paintless dent removal across Houston — at your home, work, or dealership. No shop drop-off for most jobs."
             factor={0.2}
           />
