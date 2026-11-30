@@ -149,7 +149,7 @@ export default function HomeParallaxSections() {
           />
           <FeatureCard
             icon={Shield}
-            title="Insurance approved support"
+            title="Insurance Preferred"
             body="Clear estimates and documentation for auto hail damage repair claims. Guarantee + lifetime warranty on our work."
             factor={0.28}
           />
