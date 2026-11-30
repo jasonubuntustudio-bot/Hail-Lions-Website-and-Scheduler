@@ -8,7 +8,7 @@ export function cn(...inputs: ClassValue[]) {
 export const PHONE = "(281) 994-8889";
 export const PHONE_TEL = "+12819948889";
 export const BUSINESS_NAME = "Hail Lions";
-export const TAGLINE = "The King of Dent Repair";
+export const TAGLINE = "The Kings of Dent Repair";
 
 /** Primary owner */
 export const OWNER_1_NAME = "Jason Huddleston";

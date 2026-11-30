@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     telephone: true,
   },
   openGraph: {
-    title: "Hail Lions — The King of Dent Repair",
+    title: "Hail Lions — The Kings of Dent Repair",
     description:
       "Mobile paintless dent repair across greater Houston. Start with photos for a fast estimate.",
     type: "website",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hail Lions — The King of Dent Repair",
+    title: "Hail Lions — The Kings of Dent Repair",
     description:
       "Mobile paintless dent repair across greater Houston. Start with photos for a fast estimate.",
     images: ["/images/hero.webp"],

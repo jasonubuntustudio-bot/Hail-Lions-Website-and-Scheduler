@@ -41,7 +41,7 @@ export default function Header() {
               Hail Lions
             </span>
             <span className="text-[10px] sm:text-xs text-cyan-400 hidden xs:block">
-              The King of Dent Repair
+              The Kings of Dent Repair
             </span>
           </div>
         </Link>

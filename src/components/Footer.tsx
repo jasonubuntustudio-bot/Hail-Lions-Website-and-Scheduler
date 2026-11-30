@@ -12,7 +12,7 @@ export default function Footer() {
               <Image src="/logo.png" alt="Hail Lions" width={40} height={40} />
               <div>
                 <span className="font-bold text-white block">Hail Lions</span>
-                <span className="text-xs text-cyan-400">The King of Dent Repair</span>
+                <span className="text-xs text-cyan-400">The Kings of Dent Repair</span>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">

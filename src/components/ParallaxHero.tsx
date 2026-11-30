@@ -93,7 +93,7 @@ export default function ParallaxHero() {
         </p>
 
         <h1 className="text-glow mb-4 text-4xl font-bold leading-[1.05] text-white sm:text-5xl md:text-7xl">
-          The King of
+          The Kings of
           <br />
           <span className="bg-gradient-to-r from-cyan-300 via-cyan-400 to-blue-400 bg-clip-text text-transparent">
             Dent Repair
