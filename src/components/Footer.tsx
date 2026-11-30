@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-3">Services</h4>
+            <p className="font-semibold text-white mb-3">Services</p>
             <ul className="space-y-1 text-sm text-gray-400">
               <li>
                 <Link href="/services" className="hover:text-cyan-400 block py-2">
