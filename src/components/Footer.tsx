@@ -53,7 +53,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-3">Areas</h4>
+            <p className="font-semibold text-white mb-3">Areas</p>
             <ul className="space-y-1 text-sm text-gray-400">
               <li>
                 <Link href="/areas" className="hover:text-cyan-400 block py-1.5">
@@ -94,7 +94,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-white mb-3">Contact</h4>
+            <p className="font-semibold text-white mb-3">Contact</p>
             <p className="text-sm text-gray-400 mb-2">
               <a href={`tel:${PHONE_TEL}`} className="text-cyan-400 hover:underline">
                 {PHONE}
