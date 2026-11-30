@@ -23,7 +23,7 @@ export default function ParallaxImage({
   factor = 0.35,
   sizes = "100vw",
   priority = false,
-  quality = 85,
+  quality = 75,
 }: Props) {
   const { ref, y } = useParallax(factor);
 

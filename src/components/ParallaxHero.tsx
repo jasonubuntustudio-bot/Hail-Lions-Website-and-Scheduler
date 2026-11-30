@@ -57,9 +57,10 @@ export default function ParallaxHero() {
             alt="Premium vehicle — paintless dent repair"
             fill
             priority
+            fetchPriority="high"
             className="object-cover object-center"
-            sizes="(max-width: 768px) 100vw, 1400px"
-            quality={85}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1400px"
+            quality={75}
           />
         </div>
       </div>
@@ -77,10 +78,11 @@ export default function ParallaxHero() {
             <Image
               src="/logo.png"
               alt="Hail Lions"
-              width={100}
-              height={100}
+              width={112}
+              height={112}
               className="relative h-24 w-24 rounded-full object-cover shadow-2xl shadow-cyan-500/30 ring-2 ring-cyan-400/50 sm:h-28 sm:w-28"
-              priority
+              sizes="112px"
+              quality={80}
             />
           </div>
         </div>

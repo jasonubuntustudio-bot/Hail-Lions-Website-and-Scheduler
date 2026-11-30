@@ -9,11 +9,14 @@ import { localBusinessJsonLd } from "@/lib/schema";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+  preload: true,
+  adjustFontFallback: true,
 });
 
 const site =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://hail-lions-website-and-scheduler.vercel.app";
+  "https://haillions.com";
 
 export const viewport: Viewport = {
   width: "device-width",

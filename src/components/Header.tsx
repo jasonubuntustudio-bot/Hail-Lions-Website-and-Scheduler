@@ -32,7 +32,9 @@ export default function Header() {
             width={40}
             height={40}
             className="rounded-full shrink-0"
+            sizes="40px"
             priority
+            quality={80}
           />
           <div className="min-w-0">
             <span className="text-base sm:text-lg font-bold text-white tracking-tight block leading-tight truncate">
