@@ -107,12 +107,12 @@ export default function HomeParallaxSections() {
               >
                 <ParallaxImage
                   src={s.img}
-                  alt={s.title}
+                  alt={s.imgAlt}
                   factor={SERVICE_FACTORS[i] ?? 0.3}
                   className="absolute inset-0 h-full w-full"
                   imageClassName="object-cover object-center transition duration-500 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 400px"
-                  quality={85}
+                  quality={70}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-black/20" />
                 <div className="absolute bottom-0 left-0 right-0 p-5">
@@ -183,7 +183,7 @@ export default function HomeParallaxSections() {
             ? We assess from your photos, explain what PDR can and cannot do, and
             give an honest estimate.
           </p>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-400">
             Serving{" "}
             <Link href="/areas/houston" className="text-cyan-400 hover:underline">
               Houston

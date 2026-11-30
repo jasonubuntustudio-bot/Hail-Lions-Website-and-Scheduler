@@ -59,8 +59,8 @@ export default function ParallaxHero() {
             priority
             fetchPriority="high"
             className="object-cover object-center"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1400px"
-            quality={75}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1200px"
+            quality={60}
           />
         </div>
       </div>

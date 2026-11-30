@@ -100,8 +100,8 @@ export default function Footer() {
                 {PHONE}
               </a>
             </p>
-            <p className="text-sm text-gray-500 mb-1">Jason Huddleston · Co-Owner</p>
-            <p className="text-sm text-gray-500 mb-4">Derrick Fraser · Co-Owner</p>
+            <p className="text-sm text-gray-400 mb-1">Jason Huddleston · Co-Owner</p>
+            <p className="text-sm text-gray-400 mb-4">Derrick Fraser · Co-Owner</p>
             <p className="text-sm text-gray-400 mb-4">Houston, TX & surrounding areas</p>
             <div className="flex flex-col gap-2 sm:flex-row">
               <Link
@@ -120,7 +120,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <div className="border-t border-gray-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-gray-400">
           <span>© {new Date().getFullYear()} Hail Lions LLC. All rights reserved.</span>
           <div className="flex gap-4">
             <Link href="/quote" className="hover:text-cyan-400">
